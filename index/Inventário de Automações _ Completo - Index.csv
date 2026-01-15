@@ -1,0 +1,13 @@
+Grandes Áreas,Sub-Áreas,,Dados Sensíveis,Criticidade do Negócio,Status de Risco,Status Operacional,,Nível Técnico,Nível de Negócio,Arquétipo 
+DT,PMO,,Não (Dados Públicos/Gerais),Crítica (S0 - Para a operação/faturamento),✅ Controlado (Compliance OK),Em Produção,,1 - Nenhum (Apenas Usuário Final),1 - Executor (Executa sem visão do todo),Prompt Commander (Power User IA)
+GT,Professional Services,,Sim - PII (Dados Pessoais/LGPD),Alta (Impacta cliente final/SLA),⚠️ Atenção (Monitorar),Em Piloto / POC,,"2 - Básico (Prompts, Excel simples)",2 - Operacional (Conhece a rotina local),Citizen Developer (Low-Code)
+Corporate,Managed Services,,Sim - Financeiro/Bancário,Média (Impacta produtividade interna),⛔ Alto Risco (Shadow IT),Em Desenvolvimento,,"3 - Intermediário (Low-code, Scripts simples)",3 - Tático (Conhece o fluxo da área),Engenheiro de Automação (Dev/Pro-Code)
+PX,Customer Onboarding,,Sim - Estratégico (Segredo Industrial),Baixa (Cosmético/Nice-to-have),🔒 Violação (Bloquear Imediato),Em Manutenção (Parado),,"4 - Avançado (Dev, APIs, Cloud)",4 - Estratégico (Visão cross-área),Arquiteto de Processos (Analista)
+,Customer Retention,,Sim - Senhas/Credenciais,Desconhecida,❓ Não Avaliado,Bloqueado,,"5 - Expert (Arquiteto, IA Avançada)",5 - Dono do Processo (Visão ponta-a-ponta),Curador de Dados (Data Steward)
+,Customer Experience,,Em Análise,,,Descomissionado (Morto),,,,Business Owner (Dono da Dor)
+,RH,,,,,,,,,Conector (Evangelista)
+,Financeiro,,,,,,,,,Curioso/Iniciante
+,Jurídico,,,,,,,,,
+,Admin,,,,,,,,,
+,SDR,,,,,,,,,
+,Marketing / Criação,,,,,,,,,

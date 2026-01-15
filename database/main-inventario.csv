@@ -1,0 +1,31 @@
+ID,Nome da Automação,,Grande Área,Sub-Área,Business Owner (Dono da Dor),Technical Owner (Maker/Sustentação),Tecnologia Principal,Infraestrutura / Hospedagem,Dados Sensíveis?,Criticidade do Negócio,Status de Risco (Gov),Status Operacional
+1,Automação para encontrar os Contratos Ativos,,Corporate,Jurídico,Gabriele Moreira,Raphael Andrade,,,Não (Dados Públicos/Gerais),Média (Impacta produtividade interna),❓ Não Avaliado,Descomissionado (Morto)
+2,Processamento das Gravações do Zenvia | Insights,,GT,SDR,Caio Rocha,Raphael Andrade,,,Não (Dados Públicos/Gerais),Média,❓ Não Avaliado,Em Manutenção (Parado)
+3,Processo de Qualificação de Leads,,GT,SDR,Caio Rocha,Raphael Andrade,,,Não (Dados Públicos/Gerais),Alta,❓ Não Avaliado,Em Produção
+4,Análise de Dados em Redes Sociais ,,GT,Marketing / Criação,Glenda Rocha,Raphael Andrade,,,Não (Dados Públicos/Gerais),Média,❓ Não Avaliado,Em Produção
+5,Checklist de Preenchimento e Pendências do Vendedor,,GT,Customer Experience,Gabriella Melo,Raphael Andrade,,,Não (Dados Públicos/Gerais),Alta,❓ Não Avaliado,Em Produção
+6,Análise de billing account,,GT,Customer Retention,José Gomes,Raphael Andrade,,,Não (Dados Públicos/Gerais),Alta,❓ Não Avaliado,Em Produção
+7,Radar de Vendas,,GT,Customer Onboarding,Gabriele Moreira,Guilherme Fialho,,,Não (Dados Públicos/Gerais),Média,❓ Não Avaliado,Em Piloto / POC
+8,Kube Detective,,DT,Managed Services,,Italo Teixeira,,,,,,
+9,Cloud Advisor,,DT,Managed Services,,Italo Teixeira,,,,,,
+10,Ticket Inteligence,,DT,Managed Services,,Italo Teixeira,,,,,,
+11,FinOps Insights,,DT,Managed Services,,Italo Teixeira,,,,,,
+12,Data Services - Agents AI,,DT,Managed Services,,Italo Teixeira,,,,,,
+13,"Disparo de Feedback Semanal (Projetos Ativos
+","Benefícios: Alcance de 100% dos pontos focais, garantia de acompanhamento da qualidade e canal direto entre cliente e Quality.
+Resultado: Base consolidada (Sheets) com avaliações quantitativas mensais.",DT,PMO,Elisa Flach,Mateus Menezes," BigQuery, Apps Script, Sheets, Email.",,,,,Em Produção
+14,Notificações de Status e Temperatura/closeout,"Função: Alertas automáticos via chat para líderes, CO e CX sobre atualizações de status e temperatura dos projetos.
+Resultado: Agilidade na comunicação interna.",DT,PMO,Elisa Flach,Mateus Menezes," Apps Script, Sheets, BigQuery.",,,,,Em Produção
+15,Automação de Faturamento (Aprovação TAF Google),"Função: Notificação automática ao time de CR sobre a aceitação de TAF pelo Google.
+Benefícios: Ganho de tempo operacional e agilidade no processo de faturamento.",DT,PMO,Rodrigo Vilela,Mateus Menezes,"n8n, Email.",,,,,Em Produção
+16,Status Report Automatizado,"Função: Envio de relatório de progresso (prazos, tarefas) para clientes e time interno.
+Benefícios: Redução de trabalho manual do GP, maior agilidade e transparência.
+Resultado: Email padronizado com status report.",DT,PMO,Elisa Flach,Mateus Menezes,"n8n, Email, Sheets, BigQuery
+",,,,,Em Piloto / POC
+17,Email de Boas-Vindas,"Função: Envio automático de boas-vindas ao cliente no início do projeto.
+Benefícios: Otimização do tempo do time de assistência e melhora no SLA.",DT,PMO,Elisa Flach,Mateus Menezes," n8n, Email, Sheets, BigQuery",,,,,Em Piloto / POC
+18,Formulário de Gestão de Mudança (v1),"Função: Pesquisa para identificar o estágio da empresa do cliente em relação à migração.
+Benefícios: Visibilidade antecipada de possíveis detratores e riscos na migração.",DT,PMO,Elisa Flach,Mateus Menezes," n8n, Email, Sheets, BigQuery",,,,,Em Piloto / POC
+19,Report - Resumo Semanal - Esteira Vivo,"Função: Envio de resumo semanal com status dos produtos que tiveram alteração de estágio.
+Benefícios: Visibilidade rápida e consolidada das atualizações para a equipe.",DT,PMO,Rodrigo Vilela,Mateus Menezes," n8n, Email, Sheets, BigQuery",,,,,Em Piloto / POC
+20,Co-pilot de Planejamento de Atividades (Paymo),,DT,PMO,Ingra Fernandes,Marcos Teixeiera,,,,,,Em Desenvolvimento
